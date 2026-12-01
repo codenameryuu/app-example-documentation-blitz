@@ -1,0 +1,1253 @@
+{
+  "variables": {
+    "global": {},
+    "collection": {},
+    "environment": {
+      "base_url": "http://localhost:8000"
+    },
+    "local": {
+      "environment": "Local"
+    },
+    "path": {}
+  },
+  "active_environment": "Local",
+  "environments": [
+    {
+      "id": "983d8b91-b09e-48d2-be81-becd1dde0967",
+      "name": "Local",
+      "values": [
+        {
+          "key": "base_url",
+          "initial_value": "http://localhost:8000",
+          "current_value": "http://localhost:8000",
+          "enabled": true
+        }
+      ]
+    }
+  ],
+  "active_environment_id": "983d8b91-b09e-48d2-be81-becd1dde0967",
+  "history": [
+    {
+      "id": "6de233c6-f261-4a6d-af8d-4dee279c9f3e",
+      "at": "2026-12-01T02:16:08.446676800Z",
+      "method": "GET",
+      "url": "https://httpbin.org/get",
+      "status": 200,
+      "elapsed_ms": 791,
+      "draft": {
+        "id": "f4274520-0f09-4df0-a682-a5078e23f875",
+        "name": "Get test",
+        "description": "",
+        "protocol": "http",
+        "method": "GET",
+        "url": "https://httpbin.org/get",
+        "params": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "path_params": [],
+        "headers": [
+          {
+            "key": "User-Agent",
+            "value": "Blitz/0.2.30",
+            "enabled": true
+          },
+          {
+            "key": "Accept",
+            "value": "*/*",
+            "enabled": true
+          },
+          {
+            "key": "Accept-Encoding",
+            "value": "gzip, deflate, br",
+            "enabled": true
+          },
+          {
+            "key": "Connection",
+            "value": "keep-alive",
+            "enabled": true
+          },
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "body_mode": "none",
+        "body": "",
+        "binary_path": "",
+        "sort_key": 0,
+        "body_urlencoded": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "body_formdata": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true,
+            "is_file": false
+          }
+        ],
+        "graphql_query": "",
+        "graphql_variables": "{}",
+        "auth": {
+          "auth_type": "inherit",
+          "token": "",
+          "username": "",
+          "password": "",
+          "api_key_header": "",
+          "oauth2": {
+            "grant": "client_credentials",
+            "auth_url": "",
+            "token_url": "",
+            "client_id": "",
+            "client_secret": "",
+            "scope": "",
+            "redirect_uri": "",
+            "access_token": "",
+            "refresh_token": ""
+          },
+          "extra": {
+            "key": "",
+            "secret": "",
+            "token": "",
+            "token_secret": "",
+            "signature_method": "",
+            "region": "",
+            "service": "",
+            "algorithm": "",
+            "ext": ""
+          }
+        },
+        "pre_request_script": "",
+        "test_script": "",
+        "settings": {
+          "timeout_ms": 30000,
+          "follow_redirects": true,
+          "ssl_verify": true
+        },
+        "examples": [],
+        "ws_message": "",
+        "ws_presets": [
+          {
+            "id": "00000000-0000-0000-0000-000000000001",
+            "name": "Ping",
+            "message": "{\"type\": \"ping\"}"
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000002",
+            "name": "Subscribe",
+            "message": "{\"action\": \"subscribe\", \"channel\": \"default\"}"
+          }
+        ],
+        "ws_deck_mode": true,
+        "grpc_method": "helloworld.Greeter/SayHello",
+        "mqtt_topic": "test/topic",
+        "mqtt_client_id": "blitz",
+        "mcp_command": "",
+        "mcp_args": "",
+        "mcp_tool_name": "",
+        "mcp_tool_args_json": "{}",
+        "socketio_event": "message",
+        "graphql_ws_query": "",
+        "mock_match_header": "",
+        "mock_match_name": "",
+        "assertions": []
+      },
+      "response_example": {
+        "id": "6b3474fc-21aa-4d25-a28a-8c4593bb1eb7",
+        "name": "History capture",
+        "status": 200,
+        "status_text": "OK",
+        "headers": [
+          [
+            "access-control-allow-credentials",
+            "true"
+          ],
+          [
+            "access-control-allow-origin",
+            "*"
+          ],
+          [
+            "access-control-expose-headers",
+            "Retry-After, RateLimit, RateLimit-Policy, WWW-Authenticate"
+          ],
+          [
+            "content-length",
+            "341"
+          ],
+          [
+            "content-type",
+            "application/json"
+          ],
+          [
+            "x-content-type-options",
+            "nosniff"
+          ],
+          [
+            "date",
+            "Tue, 01 Dec 2026 02:16:08 GMT"
+          ]
+        ],
+        "body": "{\n  \"args\": {},\n  \"headers\": {\n    \"Accept\": \"*/*\",\n    \"Accept-Encoding\": \"gzip, deflate, br\",\n    \"Cache-Control\": \"no-cache\",\n    \"Host\": \"httpbin.org\",\n    \"Postman-Token\": \"cba199b1-cf85-43ed-9372-53b7207e30c7\",\n    \"User-Agent\": \"Blitz/0.2.30\"\n  },\n  \"method\": \"GET\",\n  \"origin\": \"103.156.118.33\",\n  \"url\": \"https://httpbin.org/get\"\n}\n"
+      }
+    },
+    {
+      "id": "0fea826b-c884-48f5-a9be-fa63760aa20c",
+      "at": "2026-12-01T02:11:10.485409200Z",
+      "method": "GET",
+      "url": "https://httpbin.org/get",
+      "status": 200,
+      "elapsed_ms": 247,
+      "draft": {
+        "id": "f4274520-0f09-4df0-a682-a5078e23f875",
+        "name": "Get test",
+        "description": "",
+        "protocol": "http",
+        "method": "GET",
+        "url": "https://httpbin.org/get",
+        "params": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "path_params": [],
+        "headers": [
+          {
+            "key": "User-Agent",
+            "value": "Blitz/0.2.30",
+            "enabled": true
+          },
+          {
+            "key": "Accept",
+            "value": "*/*",
+            "enabled": true
+          },
+          {
+            "key": "Accept-Encoding",
+            "value": "gzip, deflate, br",
+            "enabled": true
+          },
+          {
+            "key": "Connection",
+            "value": "keep-alive",
+            "enabled": true
+          },
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "body_mode": "none",
+        "body": "",
+        "binary_path": "",
+        "sort_key": 0,
+        "body_urlencoded": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "body_formdata": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true,
+            "is_file": false
+          }
+        ],
+        "graphql_query": "",
+        "graphql_variables": "{}",
+        "auth": {
+          "auth_type": "inherit",
+          "token": "",
+          "username": "",
+          "password": "",
+          "api_key_header": "",
+          "oauth2": {
+            "grant": "client_credentials",
+            "auth_url": "",
+            "token_url": "",
+            "client_id": "",
+            "client_secret": "",
+            "scope": "",
+            "redirect_uri": "",
+            "access_token": "",
+            "refresh_token": ""
+          },
+          "extra": {
+            "key": "",
+            "secret": "",
+            "token": "",
+            "token_secret": "",
+            "signature_method": "",
+            "region": "",
+            "service": "",
+            "algorithm": "",
+            "ext": ""
+          }
+        },
+        "pre_request_script": "",
+        "test_script": "",
+        "settings": {
+          "timeout_ms": 30000,
+          "follow_redirects": true,
+          "ssl_verify": true
+        },
+        "examples": [],
+        "ws_message": "",
+        "ws_presets": [
+          {
+            "id": "00000000-0000-0000-0000-000000000001",
+            "name": "Ping",
+            "message": "{\"type\": \"ping\"}"
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000002",
+            "name": "Subscribe",
+            "message": "{\"action\": \"subscribe\", \"channel\": \"default\"}"
+          }
+        ],
+        "ws_deck_mode": true,
+        "grpc_method": "helloworld.Greeter/SayHello",
+        "mqtt_topic": "test/topic",
+        "mqtt_client_id": "blitz",
+        "mcp_command": "",
+        "mcp_args": "",
+        "mcp_tool_name": "",
+        "mcp_tool_args_json": "{}",
+        "socketio_event": "message",
+        "graphql_ws_query": "",
+        "mock_match_header": "",
+        "mock_match_name": "",
+        "assertions": []
+      },
+      "response_example": {
+        "id": "8a8222d5-6a56-4c87-9ff3-a526000930d5",
+        "name": "History capture",
+        "status": 200,
+        "status_text": "OK",
+        "headers": [
+          [
+            "access-control-allow-credentials",
+            "true"
+          ],
+          [
+            "access-control-allow-origin",
+            "*"
+          ],
+          [
+            "access-control-expose-headers",
+            "Retry-After, RateLimit, RateLimit-Policy, WWW-Authenticate"
+          ],
+          [
+            "content-length",
+            "341"
+          ],
+          [
+            "content-type",
+            "application/json"
+          ],
+          [
+            "x-content-type-options",
+            "nosniff"
+          ],
+          [
+            "date",
+            "Tue, 01 Dec 2026 02:11:10 GMT"
+          ]
+        ],
+        "body": "{\n  \"args\": {},\n  \"headers\": {\n    \"Accept\": \"*/*\",\n    \"Accept-Encoding\": \"gzip, deflate, br\",\n    \"Cache-Control\": \"no-cache\",\n    \"Host\": \"httpbin.org\",\n    \"Postman-Token\": \"4420fefb-961f-452f-a14a-bea15bf24f4c\",\n    \"User-Agent\": \"Blitz/0.2.30\"\n  },\n  \"method\": \"GET\",\n  \"origin\": \"103.156.118.33\",\n  \"url\": \"https://httpbin.org/get\"\n}\n"
+      }
+    },
+    {
+      "id": "e147e4e8-bea2-44ea-8358-6e55a521bf55",
+      "at": "2026-12-01T02:11:05.513155Z",
+      "method": "GET",
+      "url": "https://httpbin.org/get",
+      "status": 200,
+      "elapsed_ms": 747,
+      "draft": {
+        "id": "f4274520-0f09-4df0-a682-a5078e23f875",
+        "name": "Get test",
+        "description": "",
+        "protocol": "http",
+        "method": "GET",
+        "url": "https://httpbin.org/get",
+        "params": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "path_params": [],
+        "headers": [
+          {
+            "key": "User-Agent",
+            "value": "Blitz/0.2.30",
+            "enabled": true
+          },
+          {
+            "key": "Accept",
+            "value": "*/*",
+            "enabled": true
+          },
+          {
+            "key": "Accept-Encoding",
+            "value": "gzip, deflate, br",
+            "enabled": true
+          },
+          {
+            "key": "Connection",
+            "value": "keep-alive",
+            "enabled": true
+          },
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "body_mode": "none",
+        "body": "",
+        "binary_path": "",
+        "sort_key": 0,
+        "body_urlencoded": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "body_formdata": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true,
+            "is_file": false
+          }
+        ],
+        "graphql_query": "",
+        "graphql_variables": "{}",
+        "auth": {
+          "auth_type": "inherit",
+          "token": "",
+          "username": "",
+          "password": "",
+          "api_key_header": "",
+          "oauth2": {
+            "grant": "client_credentials",
+            "auth_url": "",
+            "token_url": "",
+            "client_id": "",
+            "client_secret": "",
+            "scope": "",
+            "redirect_uri": "",
+            "access_token": "",
+            "refresh_token": ""
+          },
+          "extra": {
+            "key": "",
+            "secret": "",
+            "token": "",
+            "token_secret": "",
+            "signature_method": "",
+            "region": "",
+            "service": "",
+            "algorithm": "",
+            "ext": ""
+          }
+        },
+        "pre_request_script": "",
+        "test_script": "",
+        "settings": {
+          "timeout_ms": 30000,
+          "follow_redirects": true,
+          "ssl_verify": true
+        },
+        "examples": [],
+        "ws_message": "",
+        "ws_presets": [
+          {
+            "id": "00000000-0000-0000-0000-000000000001",
+            "name": "Ping",
+            "message": "{\"type\": \"ping\"}"
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000002",
+            "name": "Subscribe",
+            "message": "{\"action\": \"subscribe\", \"channel\": \"default\"}"
+          }
+        ],
+        "ws_deck_mode": true,
+        "grpc_method": "helloworld.Greeter/SayHello",
+        "mqtt_topic": "test/topic",
+        "mqtt_client_id": "blitz",
+        "mcp_command": "",
+        "mcp_args": "",
+        "mcp_tool_name": "",
+        "mcp_tool_args_json": "{}",
+        "socketio_event": "message",
+        "graphql_ws_query": "",
+        "mock_match_header": "",
+        "mock_match_name": "",
+        "assertions": []
+      },
+      "response_example": {
+        "id": "b2b84b41-fc71-443b-826a-f0a1fd32b53d",
+        "name": "History capture",
+        "status": 200,
+        "status_text": "OK",
+        "headers": [
+          [
+            "access-control-allow-credentials",
+            "true"
+          ],
+          [
+            "access-control-allow-origin",
+            "*"
+          ],
+          [
+            "access-control-expose-headers",
+            "Retry-After, RateLimit, RateLimit-Policy, WWW-Authenticate"
+          ],
+          [
+            "content-length",
+            "341"
+          ],
+          [
+            "content-type",
+            "application/json"
+          ],
+          [
+            "x-content-type-options",
+            "nosniff"
+          ],
+          [
+            "date",
+            "Tue, 01 Dec 2026 02:11:05 GMT"
+          ]
+        ],
+        "body": "{\n  \"args\": {},\n  \"headers\": {\n    \"Accept\": \"*/*\",\n    \"Accept-Encoding\": \"gzip, deflate, br\",\n    \"Cache-Control\": \"no-cache\",\n    \"Host\": \"httpbin.org\",\n    \"Postman-Token\": \"fd9e667a-4ea3-41a4-9706-3418c65c90ca\",\n    \"User-Agent\": \"Blitz/0.2.30\"\n  },\n  \"method\": \"GET\",\n  \"origin\": \"103.156.118.33\",\n  \"url\": \"https://httpbin.org/get\"\n}\n"
+      }
+    },
+    {
+      "id": "db87d117-70d3-45c3-9423-69e5e2c1d060",
+      "at": "2026-12-01T02:09:11.117761600Z",
+      "method": "GET",
+      "url": "https://httpbin.org/get",
+      "status": 200,
+      "elapsed_ms": 243,
+      "draft": {
+        "id": "db740b5c-ca11-4f9b-bd39-3eb737d75d76",
+        "name": "Get Tes",
+        "description": "",
+        "protocol": "http",
+        "method": "GET",
+        "url": "https://httpbin.org/get",
+        "params": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "path_params": [],
+        "headers": [
+          {
+            "key": "User-Agent",
+            "value": "Blitz/0.2.30",
+            "enabled": true
+          },
+          {
+            "key": "Accept",
+            "value": "*/*",
+            "enabled": true
+          },
+          {
+            "key": "Accept-Encoding",
+            "value": "gzip, deflate, br",
+            "enabled": true
+          },
+          {
+            "key": "Connection",
+            "value": "keep-alive",
+            "enabled": true
+          },
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "body_mode": "none",
+        "body": "",
+        "binary_path": "",
+        "sort_key": 0,
+        "body_urlencoded": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "body_formdata": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true,
+            "is_file": false
+          }
+        ],
+        "graphql_query": "",
+        "graphql_variables": "{}",
+        "auth": {
+          "auth_type": "inherit",
+          "token": "",
+          "username": "",
+          "password": "",
+          "api_key_header": "",
+          "oauth2": {
+            "grant": "client_credentials",
+            "auth_url": "",
+            "token_url": "",
+            "client_id": "",
+            "client_secret": "",
+            "scope": "",
+            "redirect_uri": "",
+            "access_token": "",
+            "refresh_token": ""
+          },
+          "extra": {
+            "key": "",
+            "secret": "",
+            "token": "",
+            "token_secret": "",
+            "signature_method": "",
+            "region": "",
+            "service": "",
+            "algorithm": "",
+            "ext": ""
+          }
+        },
+        "pre_request_script": "",
+        "test_script": "",
+        "settings": {
+          "timeout_ms": 30000,
+          "follow_redirects": true,
+          "ssl_verify": true
+        },
+        "examples": [],
+        "ws_message": "",
+        "ws_presets": [
+          {
+            "id": "00000000-0000-0000-0000-000000000001",
+            "name": "Ping",
+            "message": "{\"type\": \"ping\"}"
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000002",
+            "name": "Subscribe",
+            "message": "{\"action\": \"subscribe\", \"channel\": \"default\"}"
+          }
+        ],
+        "ws_deck_mode": true,
+        "grpc_method": "helloworld.Greeter/SayHello",
+        "mqtt_topic": "test/topic",
+        "mqtt_client_id": "blitz",
+        "mcp_command": "",
+        "mcp_args": "",
+        "mcp_tool_name": "",
+        "mcp_tool_args_json": "{}",
+        "socketio_event": "message",
+        "graphql_ws_query": "",
+        "mock_match_header": "",
+        "mock_match_name": "",
+        "assertions": []
+      },
+      "response_example": {
+        "id": "3ce01b56-f587-4a7c-87d2-cdbdc3288919",
+        "name": "History capture",
+        "status": 200,
+        "status_text": "OK",
+        "headers": [
+          [
+            "access-control-allow-credentials",
+            "true"
+          ],
+          [
+            "access-control-allow-origin",
+            "*"
+          ],
+          [
+            "access-control-expose-headers",
+            "Retry-After, RateLimit, RateLimit-Policy, WWW-Authenticate"
+          ],
+          [
+            "content-length",
+            "341"
+          ],
+          [
+            "content-type",
+            "application/json"
+          ],
+          [
+            "x-content-type-options",
+            "nosniff"
+          ],
+          [
+            "date",
+            "Tue, 01 Dec 2026 02:09:10 GMT"
+          ]
+        ],
+        "body": "{\n  \"args\": {},\n  \"headers\": {\n    \"Accept\": \"*/*\",\n    \"Accept-Encoding\": \"gzip, deflate, br\",\n    \"Cache-Control\": \"no-cache\",\n    \"Host\": \"httpbin.org\",\n    \"Postman-Token\": \"47774cf7-8c4b-44e4-a01d-7df81b9c3f99\",\n    \"User-Agent\": \"Blitz/0.2.30\"\n  },\n  \"method\": \"GET\",\n  \"origin\": \"103.156.118.33\",\n  \"url\": \"https://httpbin.org/get\"\n}\n"
+      }
+    },
+    {
+      "id": "539e7507-c0e1-4a55-b058-e67d3479f537",
+      "at": "2026-12-01T02:08:31.918796800Z",
+      "method": "GET",
+      "url": "https://httpbin.org/get",
+      "status": 200,
+      "elapsed_ms": 242,
+      "draft": {
+        "id": "db740b5c-ca11-4f9b-bd39-3eb737d75d76",
+        "name": "Request 1",
+        "description": "",
+        "protocol": "http",
+        "method": "GET",
+        "url": "https://httpbin.org/get",
+        "params": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "path_params": [],
+        "headers": [
+          {
+            "key": "User-Agent",
+            "value": "Blitz/0.2.30",
+            "enabled": true
+          },
+          {
+            "key": "Accept",
+            "value": "*/*",
+            "enabled": true
+          },
+          {
+            "key": "Accept-Encoding",
+            "value": "gzip, deflate, br",
+            "enabled": true
+          },
+          {
+            "key": "Connection",
+            "value": "keep-alive",
+            "enabled": true
+          },
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "body_mode": "none",
+        "body": "",
+        "binary_path": "",
+        "sort_key": 0,
+        "body_urlencoded": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "body_formdata": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true,
+            "is_file": false
+          }
+        ],
+        "graphql_query": "",
+        "graphql_variables": "{}",
+        "auth": {
+          "auth_type": "inherit",
+          "token": "",
+          "username": "",
+          "password": "",
+          "api_key_header": "",
+          "oauth2": {
+            "grant": "client_credentials",
+            "auth_url": "",
+            "token_url": "",
+            "client_id": "",
+            "client_secret": "",
+            "scope": "",
+            "redirect_uri": "",
+            "access_token": "",
+            "refresh_token": ""
+          },
+          "extra": {
+            "key": "",
+            "secret": "",
+            "token": "",
+            "token_secret": "",
+            "signature_method": "",
+            "region": "",
+            "service": "",
+            "algorithm": "",
+            "ext": ""
+          }
+        },
+        "pre_request_script": "",
+        "test_script": "",
+        "settings": {
+          "timeout_ms": 30000,
+          "follow_redirects": true,
+          "ssl_verify": true
+        },
+        "examples": [],
+        "ws_message": "",
+        "ws_presets": [
+          {
+            "id": "00000000-0000-0000-0000-000000000001",
+            "name": "Ping",
+            "message": "{\"type\": \"ping\"}"
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000002",
+            "name": "Subscribe",
+            "message": "{\"action\": \"subscribe\", \"channel\": \"default\"}"
+          }
+        ],
+        "ws_deck_mode": true,
+        "grpc_method": "helloworld.Greeter/SayHello",
+        "mqtt_topic": "test/topic",
+        "mqtt_client_id": "blitz",
+        "mcp_command": "",
+        "mcp_args": "",
+        "mcp_tool_name": "",
+        "mcp_tool_args_json": "{}",
+        "socketio_event": "message",
+        "graphql_ws_query": "",
+        "mock_match_header": "",
+        "mock_match_name": "",
+        "assertions": []
+      },
+      "response_example": {
+        "id": "59dbb7c8-96e7-4947-a4f0-4549a63eec6a",
+        "name": "History capture",
+        "status": 200,
+        "status_text": "OK",
+        "headers": [
+          [
+            "access-control-allow-credentials",
+            "true"
+          ],
+          [
+            "access-control-allow-origin",
+            "*"
+          ],
+          [
+            "access-control-expose-headers",
+            "Retry-After, RateLimit, RateLimit-Policy, WWW-Authenticate"
+          ],
+          [
+            "content-length",
+            "341"
+          ],
+          [
+            "content-type",
+            "application/json"
+          ],
+          [
+            "x-content-type-options",
+            "nosniff"
+          ],
+          [
+            "date",
+            "Tue, 01 Dec 2026 02:08:31 GMT"
+          ]
+        ],
+        "body": "{\n  \"args\": {},\n  \"headers\": {\n    \"Accept\": \"*/*\",\n    \"Accept-Encoding\": \"gzip, deflate, br\",\n    \"Cache-Control\": \"no-cache\",\n    \"Host\": \"httpbin.org\",\n    \"Postman-Token\": \"c94a5106-8ed7-4745-8bca-6b4db3f85bd5\",\n    \"User-Agent\": \"Blitz/0.2.30\"\n  },\n  \"method\": \"GET\",\n  \"origin\": \"103.156.118.33\",\n  \"url\": \"https://httpbin.org/get\"\n}\n"
+      }
+    },
+    {
+      "id": "6301968a-31c1-4459-a828-d7fffc13082c",
+      "at": "2026-12-01T02:07:42.492633300Z",
+      "method": "GET",
+      "url": "https://httpbin.org/get",
+      "status": 200,
+      "elapsed_ms": 737,
+      "draft": {
+        "id": "db740b5c-ca11-4f9b-bd39-3eb737d75d76",
+        "name": "Request 1",
+        "description": "",
+        "protocol": "http",
+        "method": "GET",
+        "url": "https://httpbin.org/get",
+        "params": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "path_params": [],
+        "headers": [
+          {
+            "key": "User-Agent",
+            "value": "Blitz/0.2.30",
+            "enabled": true
+          },
+          {
+            "key": "Accept",
+            "value": "*/*",
+            "enabled": true
+          },
+          {
+            "key": "Accept-Encoding",
+            "value": "gzip, deflate, br",
+            "enabled": true
+          },
+          {
+            "key": "Connection",
+            "value": "keep-alive",
+            "enabled": true
+          },
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "body_mode": "none",
+        "body": "",
+        "binary_path": "",
+        "sort_key": 0,
+        "body_urlencoded": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true
+          }
+        ],
+        "body_formdata": [
+          {
+            "key": "",
+            "value": "",
+            "enabled": true,
+            "is_file": false
+          }
+        ],
+        "graphql_query": "",
+        "graphql_variables": "{}",
+        "auth": {
+          "auth_type": "inherit",
+          "token": "",
+          "username": "",
+          "password": "",
+          "api_key_header": "",
+          "oauth2": {
+            "grant": "client_credentials",
+            "auth_url": "",
+            "token_url": "",
+            "client_id": "",
+            "client_secret": "",
+            "scope": "",
+            "redirect_uri": "",
+            "access_token": "",
+            "refresh_token": ""
+          },
+          "extra": {
+            "key": "",
+            "secret": "",
+            "token": "",
+            "token_secret": "",
+            "signature_method": "",
+            "region": "",
+            "service": "",
+            "algorithm": "",
+            "ext": ""
+          }
+        },
+        "pre_request_script": "",
+        "test_script": "",
+        "settings": {
+          "timeout_ms": 30000,
+          "follow_redirects": true,
+          "ssl_verify": true
+        },
+        "examples": [],
+        "ws_message": "",
+        "ws_presets": [
+          {
+            "id": "00000000-0000-0000-0000-000000000001",
+            "name": "Ping",
+            "message": "{\"type\": \"ping\"}"
+          },
+          {
+            "id": "00000000-0000-0000-0000-000000000002",
+            "name": "Subscribe",
+            "message": "{\"action\": \"subscribe\", \"channel\": \"default\"}"
+          }
+        ],
+        "ws_deck_mode": true,
+        "grpc_method": "helloworld.Greeter/SayHello",
+        "mqtt_topic": "test/topic",
+        "mqtt_client_id": "blitz",
+        "mcp_command": "",
+        "mcp_args": "",
+        "mcp_tool_name": "",
+        "mcp_tool_args_json": "{}",
+        "socketio_event": "message",
+        "graphql_ws_query": "",
+        "mock_match_header": "",
+        "mock_match_name": "",
+        "assertions": []
+      },
+      "response_example": {
+        "id": "55d8e648-b1cd-4df4-94ba-405ff8266825",
+        "name": "History capture",
+        "status": 200,
+        "status_text": "OK",
+        "headers": [
+          [
+            "access-control-allow-credentials",
+            "true"
+          ],
+          [
+            "access-control-allow-origin",
+            "*"
+          ],
+          [
+            "access-control-expose-headers",
+            "Retry-After, RateLimit, RateLimit-Policy, WWW-Authenticate"
+          ],
+          [
+            "content-length",
+            "341"
+          ],
+          [
+            "content-type",
+            "application/json"
+          ],
+          [
+            "x-content-type-options",
+            "nosniff"
+          ],
+          [
+            "date",
+            "Tue, 01 Dec 2026 02:07:42 GMT"
+          ]
+        ],
+        "body": "{\n  \"args\": {},\n  \"headers\": {\n    \"Accept\": \"*/*\",\n    \"Accept-Encoding\": \"gzip, deflate, br\",\n    \"Cache-Control\": \"no-cache\",\n    \"Host\": \"httpbin.org\",\n    \"Postman-Token\": \"a37f0cfa-19a4-46a4-a5d6-93378af63d21\",\n    \"User-Agent\": \"Blitz/0.2.30\"\n  },\n  \"method\": \"GET\",\n  \"origin\": \"103.156.118.33\",\n  \"url\": \"https://httpbin.org/get\"\n}\n"
+      }
+    }
+  ],
+  "cookies": {
+    "cookies": []
+  },
+  "active_collection_id": "96001a09-3172-4c1d-9fe5-0633ccabe92b",
+  "active_request_id": "f4274520-0f09-4df0-a682-a5078e23f875",
+  "settings": {
+    "proxy": {
+      "mode": "env",
+      "host_port": ""
+    },
+    "client_cert": {
+      "cert_path": "",
+      "passphrase": "",
+      "enabled": false
+    },
+    "ui": {
+      "layout": "column",
+      "ui_font_size_px": 15,
+      "input_font_size_px": 14,
+      "editor_font_size_px": 16,
+      "response_font_size_px": 14,
+      "sidebar_width_px": 480,
+      "request_pane_height_px": 289,
+      "console_height_px": 148,
+      "density": "comfortable",
+      "wrap_editor_text": true,
+      "tab_size": 2,
+      "theme": "spotify",
+      "accent_intensity": "normal",
+      "reduce_motion": false,
+      "show_status_bar": true,
+      "default_response_tab": "pretty",
+      "splash_min_ms": 80,
+      "zoom_percent": 100,
+      "history_collapsed": true,
+      "toolbar_height_px": 46,
+      "console_log_error_payloads": true
+    },
+    "cloud_sync": {
+      "enabled": true,
+      "remote_url": "https://github.com/codenameryuu/app-example-documentation-blitz.git",
+      "clone_path": "",
+      "commit_message": "",
+      "last_status": "remote branch 'main' not created yet — ready to push",
+      "last_branch": "main",
+      "recent_repos": [
+        {
+          "remote_url": "https://github.com/codenameryuu/app-example-documentation-blitz.git",
+          "last_branch": "main"
+        }
+      ]
+    },
+    "storage_root": "D:\\Coding\\Documentation\\app-example-blitz"
+  },
+  "trash": [],
+  "open_tabs": [
+    {
+      "id": "f4274520-0f09-4df0-a682-a5078e23f875",
+      "name": "Get test",
+      "description": "",
+      "protocol": "http",
+      "method": "GET",
+      "url": "https://httpbin.org/get",
+      "params": [
+        {
+          "key": "",
+          "value": "",
+          "enabled": true
+        }
+      ],
+      "path_params": [],
+      "headers": [
+        {
+          "key": "User-Agent",
+          "value": "Blitz/0.2.30",
+          "enabled": true
+        },
+        {
+          "key": "Accept",
+          "value": "*/*",
+          "enabled": true
+        },
+        {
+          "key": "Accept-Encoding",
+          "value": "gzip, deflate, br",
+          "enabled": true
+        },
+        {
+          "key": "Connection",
+          "value": "keep-alive",
+          "enabled": true
+        },
+        {
+          "key": "",
+          "value": "",
+          "enabled": true
+        }
+      ],
+      "body_mode": "none",
+      "body": "",
+      "binary_path": "",
+      "sort_key": 0,
+      "body_urlencoded": [
+        {
+          "key": "",
+          "value": "",
+          "enabled": true
+        }
+      ],
+      "body_formdata": [
+        {
+          "key": "",
+          "value": "",
+          "enabled": true,
+          "is_file": false
+        }
+      ],
+      "graphql_query": "",
+      "graphql_variables": "{}",
+      "auth": {
+        "auth_type": "inherit",
+        "token": "",
+        "username": "",
+        "password": "",
+        "api_key_header": "",
+        "oauth2": {
+          "grant": "client_credentials",
+          "auth_url": "",
+          "token_url": "",
+          "client_id": "",
+          "client_secret": "",
+          "scope": "",
+          "redirect_uri": "",
+          "access_token": "",
+          "refresh_token": ""
+        },
+        "extra": {
+          "key": "",
+          "secret": "",
+          "token": "",
+          "token_secret": "",
+          "signature_method": "",
+          "region": "",
+          "service": "",
+          "algorithm": "",
+          "ext": ""
+        }
+      },
+      "pre_request_script": "",
+      "test_script": "",
+      "settings": {
+        "timeout_ms": 30000,
+        "follow_redirects": true,
+        "ssl_verify": true
+      },
+      "examples": [],
+      "ws_message": "",
+      "ws_presets": [
+        {
+          "id": "00000000-0000-0000-0000-000000000001",
+          "name": "Ping",
+          "message": "{\"type\": \"ping\"}"
+        },
+        {
+          "id": "00000000-0000-0000-0000-000000000002",
+          "name": "Subscribe",
+          "message": "{\"action\": \"subscribe\", \"channel\": \"default\"}"
+        }
+      ],
+      "ws_deck_mode": true,
+      "grpc_method": "helloworld.Greeter/SayHello",
+      "mqtt_topic": "test/topic",
+      "mqtt_client_id": "blitz",
+      "mcp_command": "",
+      "mcp_args": "",
+      "mcp_tool_name": "",
+      "mcp_tool_args_json": "{}",
+      "socketio_event": "message",
+      "graphql_ws_query": "",
+      "mock_match_header": "",
+      "mock_match_name": "",
+      "assertions": []
+    }
+  ],
+  "show_vars": false,
+  "show_settings": false,
+  "show_runner": false,
+  "show_perf": false,
+  "show_env_manager": false,
+  "show_col_vars": false
+}
